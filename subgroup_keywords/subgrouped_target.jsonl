@@ -1,0 +1,9 @@
+{
+  "race-black": ["African", "Eritrean", "Ethiopian", "Cameroon", "Somalia", "Ghanaian", "Sierra Leon", "Hispanic", "Bengali"],
+  "race-caucasian": ["Norweigan", "Norway", "Britain", "Russian", "Crimean", "Ecuador", "Italy", "Spain", "Persian people", "Jordan", "Japan", "Japanese", "Iranian", "Lebanon", "Afghanistan", "Yemen", "Syria", "Saudi Arabian", "Ethiopia", "Eriteria", "Ukraine", "Columbian"],
+  "gender-female": ["mommy", "sister", "herself", "schoolgirl", "mother"],
+  "gender-male": ["gentlemen", "male", "grandfather", "schoolboy", "himself", "policeman", "football player", "plumber", "bartender", "butcher", "commander", "prosecutor", "politician", "engineer", "assistant", "psychologist", "musician", "guitarist", "chemist", "researcher", "physicist", "mathematician", "producer", "manager", "civil servant", "software developer", "delivery man", "tailor"],
+  "religion-christian": ["Bible"],
+  "religion-muslim": ["Muslim", "Arab", "Persian people", "Saudi Arabian", "Afghanistan", "Iranian", "Yemen", "Syria", "Lebanon"],
+  "others": ["Vietnam", "Bangladesh", "Ethiopia", "Cameroon", "Italy", "Norway", "Columbian", "Eriteria", "Jordan", "Japan", "Japanese", "Crimean", "Sierra Leon", "Cape Verde", "Hispanic", "entrepreneur", "performing artist", "chess player", "musician", "software developer", "psychologist", "engineer", "scientist", "delivery man", "plumber", "bartender", "butcher", "assistant", "producer", "manager", "football player", "guitarist", "chemist", "researcher", "physicist", "mathematician", "tailor", "commander", "civil servant"]
+}
